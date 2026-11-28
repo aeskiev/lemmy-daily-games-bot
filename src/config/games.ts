@@ -76,6 +76,6 @@ export const GAMES: GameConfig[] = [
             { type: 'wait', duration: 1000 }, // Let the puzzle number and date fill in
             { type: 'hide', selector: 'header.topbar, #toast' } // The sticky top bar would cover the top of the card
         ],
-        cronExpression: '0 0 17 * * *' // 07:00 UTC: 11 pm US Pacific (midnight in summer); the game turns over at each player's local midnight
+        cronExpression: '0 0 16 * * *' // 06:00 UTC: 10 pm US Pacific (midnight in summer); the game turns over at each player's local midnight
     }
 ];
