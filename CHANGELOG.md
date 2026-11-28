@@ -1,3 +1,16 @@
+# [1.5.0](https://github.com/jimcullenaus/lemmy-daily-games-bot/compare/v1.4.0...v1.5.0) (2026-11-28)
+
+
+### Bug Fixes
+
+* **TimeTurtle:** open the start screen, hide the top bar, post at 16:00 Brisbane ([16d2270](https://github.com/jimcullenaus/lemmy-daily-games-bot/commit/16d2270563d6a4cb43ad32bc800f8e30d10fb8d8)), closes [#home](https://github.com/jimcullenaus/lemmy-daily-games-bot/issues/home)
+* **TimeTurtle:** post at 17:00 Brisbane (11 pm US Pacific) ([20b2b30](https://github.com/jimcullenaus/lemmy-daily-games-bot/commit/20b2b300e2337c95567a2faed50f0e39903edc16))
+
+
+### Features
+
+* add TimeTurtle ([ed53bde](https://github.com/jimcullenaus/lemmy-daily-games-bot/commit/ed53bdeb03523c60bd16e3f5d7884bd1324d4ba6))
+
 # [1.4.0](https://github.com/jimcullenaus/lemmy-daily-games-bot/compare/v1.3.8...v1.4.0) (2026-10-27)
 
 
