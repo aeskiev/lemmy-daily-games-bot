@@ -65,5 +65,17 @@ export const GAMES: GameConfig[] = [
             { type: 'wait', duration: 1000 }
         ],
         cronExpression: '0 4 15 * * *'
+    },
+    {
+        name: 'TimeTurtle',
+        url: 'https://timeturtle.org/?ref=dailygamebot#home', // #home opens the start screen; a first visit would otherwise jump into stop 1
+        titlePrefix: 'TimeTurtle',
+        screenshotSelector: '#startScreen .hero', // Start screen card: today's puzzle number, no answers shown
+        startDate: '2026-11-04', // TimeTurtle #1 was Nov 4, 2026
+        screenshotActions: [
+            { type: 'wait', duration: 1000 }, // Let the puzzle number and date fill in
+            { type: 'hide', selector: 'header.topbar, #toast' } // The sticky top bar would cover the top of the card
+        ],
+        cronExpression: '0 0 16 * * *' // 06:00 UTC: 10 pm US Pacific (midnight in summer); the game turns over at each player's local midnight
     }
 ];
